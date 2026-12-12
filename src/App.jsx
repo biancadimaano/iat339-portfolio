@@ -18,6 +18,8 @@ import {
 } from "react-router-dom";
 import StyleGuide from "./pages/StyleGuide";
 import Homepage from "./pages/Homepage";
+import Thread from "./pages/Thread";
+import Euodia from "./pages/Euodia";
 
 const router = createBrowserRouter(
   createRoutesFromElements(
@@ -36,6 +38,8 @@ const router = createBrowserRouter(
       {/* Routes */}
       <Route path="/style-guide" element={<StyleGuide />} />
       <Route path="/" element={<Homepage />} />
+      <Route path="/thread" element={<Thread />} />
+      <Route path="/euodia" element={<Euodia />} />
     </Route>,
   ),
 );

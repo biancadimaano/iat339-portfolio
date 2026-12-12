@@ -1,14 +1,19 @@
-import placeholder from "../images/image_placeholder.png";
+import { Link } from "react-router-dom";
 import "../css/normalize.css";
 import "../css/variables.css";
 import "../css/main.css";
 
-function ProjectCard({project_name, description}) {
+function ProjectCard({project_name, description, src, srcSet, sizes, alt, to}) {
   return (
-    <a href="">
+    <Link to={to}>
       <div class="project-card flex column gap-1">
         <figure class="flex column gap-05">
-          <img src={placeholder} alt="This text describes the image." />
+          <img
+              src={src}
+              srcSet={srcSet}
+              sizes={sizes}
+              alt={alt}
+            />
         </figure>
 
         <div class="project-details">
@@ -18,7 +23,7 @@ function ProjectCard({project_name, description}) {
           </p>
         </div>
       </div>
-    </a>
+    </Link>
   );
 }
 
