@@ -34,8 +34,8 @@ const router = createBrowserRouter(
       }
     >
       {/* Routes */}
-      <Route path="/" element={<StyleGuide />} />
-      <Route path="/template/homepage" element={<Homepage />} />
+      <Route path="/style-guide" element={<StyleGuide />} />
+      <Route path="/" element={<Homepage />} />
     </Route>,
   ),
 );
