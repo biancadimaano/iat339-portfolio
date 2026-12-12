@@ -18,6 +18,42 @@ body {
     max-width: 100%;
 }
 
+.site {
+    max-width: 1280px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* NAVBAR -------------------- */
+.site-nav {
+    padding: 2.5rem 4rem 1.5rem;
+}
+
+.site-nav-brand,
+.site-nav-links a {
+    font-family: 'Redaction 20', 'Times New Roman', serif;
+    font-style: italic;
+    font-weight: 300;
+    font-size: 1.25rem;
+    line-height: 100%;
+    letter-spacing: -2%;
+    color: var(--neutral-400);
+    transition: color 0.15s ease-out, transform 0.15s ease-out;
+}
+
+.site-nav-links {
+    gap: 1.5rem;
+}
+
+.site-nav-brand:hover,
+.site-nav-links a:hover,
+.site-nav-brand:focus,
+.site-nav-links a:focus {
+    color: var(--pink-300);
+    transform: translateY(-0.15rem);
+}
+
 /* TEXT ELEMENTS ------------- */
 
 h1 {
@@ -177,35 +213,71 @@ figcaption {
     font-size: 1.25rem;
 }
 
-/* CONTACT SECTION ------------ */
-.contact {
-    padding: 6rem;
-    padding-top: 2rem;
-    border-top: 1px var(--pink-400) solid;
-}
-
-.contact h4 {
-    font-size: 1.5rem;
-    margin-bottom: 1rem;
-    margin-top: 3rem;
-}
-
-.contact .text {
-    margin-bottom: 1rem;
-}
-
-.contact-list a {
-    font-size: 1.25rem;
-    font-weight: 300;
-}
-
 /* FOOTER -------------------- */
-footer {
-    margin: 6rem;
-    margin-top: 0;
+.site-footer {
+    padding: 3rem 4rem 4rem;
 }
 
-footer .display-text {
+.site-footer-brand {
     font-family: 'Redaction 20', 'Times New Roman', serif;
+    font-style: italic;
+    font-weight: 300;
     font-size: 3rem;
+    line-height: 100%;
+    letter-spacing: -2%;
+    color: var(--pink-400);
+    white-space: nowrap;
+}
+
+.site-footer-links {
+    gap: 1.5rem;
+    flex-shrink: 0;
+}
+
+.site-footer-link {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 100%;
+    letter-spacing: -2%;
+    white-space: nowrap;
+    color: var(--neutral-400);
+    transition: color 0.15s ease-out, transform 0.15s ease-out;
+}
+
+.site-footer-link span,
+.site-footer-link svg,
+.site-footer-link svg * {
+    color: inherit;
+}
+
+.site-footer-link svg {
+    display: block;
+    width: 1.5rem;
+    height: 1.5rem;
+    flex-shrink: 0;
+}
+
+.site-footer-link:hover,
+.site-footer-link:focus {
+    color: var(--pink-300);
+    transform: translateY(-0.15rem);
+}
+
+
+/* CITATIONS SECTION --------- */
+
+.react-explainer p.heading {
+    font-weight: 500 !important;
+    margin-top: 2rem;
+    margin-bottom: 0rem;
+}
+
+.react-explainer p {
+    font-weight: 200 !important;
+    line-height: 120%;
+    letter-spacing: -2%;
+    margin-bottom: 2rem;
 }

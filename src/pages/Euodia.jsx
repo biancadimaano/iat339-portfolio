@@ -1,7 +1,16 @@
 import MetaField from "../components/case-study/MetaField";
 import SectionHeading from "../components/case-study/SectionHeading";
-import Placeholder from "../components/case-study/Placeholder";
+import CaseStudyImage from "../components/case-study/CaseStudyImage";
 import Finding from "../components/case-study/Finding";
+
+import hero from "../images/euodia/hero.png";
+import solution from "../images/euodia/solution.png";
+import iteration1 from "../images/euodia/iteration-1.png";
+import iteration2 from "../images/euodia/iteration-2.png";
+import iteration3 from "../images/euodia/iteration-3.png";
+import worldbuilding1 from "../images/euodia/worldbuilding-1.png";
+import worldbuilding2 from "../images/euodia/worldbuilding-2.png";
+import brandingStrategy from "../images/euodia/branding-strategy.png";
 
 import "../css/normalize.css";
 import "../css/variables.css";
@@ -35,7 +44,11 @@ function Euodia() {
             </MetaField>
           </div>
         </div>
-        <Placeholder className="placeholder-hero" />
+        <CaseStudyImage
+          src={hero}
+          alt="Euodia smartwatch hero screens"
+          className="case-study-image-hero"
+        />
       </header>
 
       <section class="case-study-section">
@@ -80,7 +93,11 @@ function Euodia() {
             Euodia turns scattered survival tools into one glanceable interface.
           </p>
         </SectionHeading>
-        <Placeholder className="placeholder-lg" />
+        <CaseStudyImage
+          src={solution}
+          alt="Euodia interface screens for inventory, map, and infected data"
+          className="case-study-image-lg"
+        />
       </section>
 
       <section class="case-study-section">
@@ -89,21 +106,27 @@ function Euodia() {
           <Finding
             title="Our first ideas were too complicated."
             body="Early prototypes lacked a clear direction and put all the emphasis on the hologram, rather than the watch which users would interact with more."
+            src={iteration1}
+            alt="Early Euodia map interface iteration"
           />
           <Finding
             title="Feedback changed our design direction."
             body="We were asked to picture someone in an active crisis using the product which pushed us to design for both slow and fast-paced situations."
+            src={iteration2}
+            alt="Euodia iteration exploring crisis-focused design"
           />
           <Finding
-            title="Worldbuilding shaped every design decision."
+            title="Worldbuilding shaped every decision."
             body="We sketched extensively and built out the story of our world so we understood who and what we were designing for."
+            src={iteration3}
+            alt="Euodia worldbuilding sketch iteration"
           />
         </div>
       </section>
 
       <section class="case-study-section">
         <SectionHeading
-          label="branding strategy"
+          label="process"
           title="From worldbuilding to a final video."
         >
           <p class="paragraph">
@@ -115,8 +138,16 @@ function Euodia() {
             Euodia in action.
           </p>
         </SectionHeading>
-        <Placeholder className="placeholder-wireframes" />
-        <Placeholder className="placeholder-code" />
+        <CaseStudyImage
+          src={worldbuilding1}
+          alt="Euodia worldbuilding sketches and wireframe exploration"
+          className="case-study-image-section"
+        />
+        <CaseStudyImage
+          src={worldbuilding2}
+          alt="Euodia process work from sketching to prototype"
+          className="case-study-image-section"
+        />
       </section>
 
       <section class="case-study-section">
@@ -131,7 +162,11 @@ function Euodia() {
             users can reach vital information without alerting nearby threats.
           </p>
         </SectionHeading>
-        <Placeholder className="placeholder-code" />
+        <CaseStudyImage
+          src={brandingStrategy}
+          alt="Euodia color palette and interface branding references"
+          className="case-study-image-section"
+        />
       </section>
 
       <section class="case-study-section">
@@ -139,15 +174,14 @@ function Euodia() {
           label="final solution"
           title="A futuristic watch interface built for survival, with microinteractions that make it feel alive."
         />
-        <Placeholder className="placeholder-final" />
-        <div class="process-split">
-          <Placeholder className="placeholder-process" />
-          <Placeholder className="placeholder-process" />
-        </div>
-        <div class="findings-grid">
-          <Placeholder className="placeholder-md" />
-          <Placeholder className="placeholder-md" />
-          <Placeholder className="placeholder-md" />
+        <div class="case-study-video">
+          <iframe
+            src="https://www.youtube.com/embed/Y9Xr2kVliIU"
+            title="Euodia final solution video"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerPolicy="strict-origin-when-cross-origin"
+            allowFullScreen
+          ></iframe>
         </div>
       </section>
 

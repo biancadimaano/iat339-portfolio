@@ -5,8 +5,8 @@ body {
 
 /* HERO SECTION ------------- */
 .hero {
-    height: calc(100vh - 8rem);
-    padding: 4rem;
+    height: calc(100vh - 12rem);
+    padding: 2rem 4rem 4rem;
     position: relative;
     overflow-x: hidden;
 }
@@ -47,16 +47,118 @@ body {
 }
 
 .hero-background {
-    height: calc(100vh + 3rem);
+    height: calc(90vh);
     width: auto;
     position: absolute;
-    top: -3rem;
-    right: -4rem;
+    bottom: 2rem;
+    right: 0;
     z-index: -1000;
 }
 
 /* PROJECTS LIST ------------ */
+.selected-works {
+    padding: 3rem 4rem 0;
+}
+
+.selected-works-label {
+    font-family: 'Redaction 20', 'Times New Roman', serif;
+    font-style: italic;
+    font-weight: 300;
+    font-size: 1rem;
+    color: var(--pink-300);
+    margin-bottom: 1.5rem;
+}
+
 .projects-list {
     background-color: transparent;
-    padding: 3rem;
+    padding: 0;
+}
+
+/* ABOUT ME ----------------- */
+.about-me {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 3rem 4rem 4rem;
+}
+
+.about-me-copy {
+    gap: 1.5rem;
+}
+
+.about-me-copy .about-me-label {
+    font-family: 'Redaction 20', 'Times New Roman', serif;
+    font-style: italic;
+    font-weight: 300;
+    font-size: 1rem;
+    line-height: normal;
+    letter-spacing: normal;
+    color: var(--pink-300);
+}
+
+.about-me-copy p:not(.about-me-label) {
+    font-weight: 200;
+    font-size: 1.5rem;
+    line-height: 100%;
+    letter-spacing: -4%;
+    color: var(--neutral-500);
+}
+
+.about-me-copy a {
+    font-weight: 200;
+    color: var(--neutral-500);
+}
+
+.about-me-copy a:hover,
+.about-me-copy a:focus {
+    color: var(--pink-300);
+}
+
+.about-me-photos {
+    gap: 1rem;
+    width: 100%;
+}
+
+.about-me-photo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    flex: 1 1 0;
+    min-width: 0;
+    margin: 0;
+}
+
+.about-me-photo img {
+    display: block;
+    width: 100%;
+    height: 17.75rem;
+    object-fit: cover;
+    object-position: center;
+    background-color: #d9d9d9;
+}
+
+.about-me-photo-figma img {
+    object-position: left center;
+}
+
+.about-me-photo-frame {
+    overflow: hidden;
+    width: 100%;
+    height: 17.75rem;
+    background-color: #d9d9d9;
+}
+
+.about-me-photo-discord .about-me-photo-frame img {
+    width: 100%;
+    height: 100%;
+    transform: scale(1.21) translateX(5%) translateY(2%);
+    transform-origin: center center;
+}
+
+.about-me-photo figcaption {
+    font-weight: 200;
+    font-size: 0.875rem;
+    line-height: 120%;
+    letter-spacing: -2%;
+    color: var(--neutral-400);
 }

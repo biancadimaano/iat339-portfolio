@@ -1,8 +1,21 @@
 import MetaField from "../components/case-study/MetaField";
 import SectionHeading from "../components/case-study/SectionHeading";
-import Placeholder from "../components/case-study/Placeholder";
+import CaseStudyImage from "../components/case-study/CaseStudyImage";
 import Finding from "../components/case-study/Finding";
 import Insight from "../components/case-study/Insight";
+
+import hero from "../images/thread/hero.png";
+import solution from "../images/thread/solution.png";
+import interview1 from "../images/thread/interview-1.png";
+import interview2 from "../images/thread/interview-2.png";
+import interview3 from "../images/thread/interview-3.png";
+import test1 from "../images/thread/test-1.png";
+import test2 from "../images/thread/test-2.png";
+import sketch from "../images/thread/sketch.png";
+import wireframe1 from "../images/thread/wireframe-1.png";
+import wireframe2 from "../images/thread/wireframe-2.png";
+import constraint from "../images/thread/constraint.png";
+import finalImage from "../images/thread/final.png";
 
 import "../css/normalize.css";
 import "../css/variables.css";
@@ -14,13 +27,13 @@ function Thread() {
     <div class="case-study">
       <header class="case-study-hero">
         <h1>Thread</h1>
-        <div class="case-study-intro flex row justify-between">
+        <div class="case-study-intro">
           <p class="case-study-intro-text">
             A term-long exploration of making AI interactions more intuitive and
             accessible by reducing the need for traditional prompting, using
             fashion styling as our design space.
           </p>
-          <div class="case-study-meta flex row">
+          <div class="case-study-meta">
             <MetaField label="duration">
               <p>Spring 2025 (13 weeks)</p>
             </MetaField>
@@ -36,7 +49,11 @@ function Thread() {
             </MetaField>
           </div>
         </div>
-        <Placeholder className="placeholder-hero" />
+        <CaseStudyImage
+          src={hero}
+          alt="Thread app hero screens showing closet, product, and onboarding"
+          className="case-study-image-hero"
+        />
       </header>
 
       <section class="case-study-section">
@@ -53,7 +70,7 @@ function Thread() {
           </p>
         </SectionHeading>
         <div class="challenge-box">
-          <p class="eyebrow">our challenge</p>
+          <p class="challenge-label">our challenge</p>
           <p class="challenge-text">
             How might we help novice users confidently interact with AI tools and
             get meaningful answers without needing to know how to prompt?
@@ -85,32 +102,50 @@ function Thread() {
             experience.
           </p>
         </SectionHeading>
-        <Placeholder className="placeholder-lg" />
+        <CaseStudyImage
+          src={solution}
+          alt="Thread onboarding quiz and outfit recommendation screens"
+          className="case-study-image-lg"
+        />
       </section>
 
       <section class="case-study-section">
         <SectionHeading label="user interviews" />
-        <div class="findings-grid flex row">
+        <div class="findings-grid">
           <Finding
             title="Prompt engineering is a barrier."
             body="Interviewees struggled with phrasing AI queries and providing enough detail."
+            src={interview1}
+            alt="Illustration of an open-ended AI prompt field"
           />
           <Finding
             title="Avoidance using AI tools."
             body="80% of interviewees did not know what AI could do for them, leading to avoidance."
+            src={interview2}
+            alt="Illustration representing avoidance of AI tools"
           />
           <Finding
             title="Too much trial-and-error."
             body="Interviewees disliked trial-and-error and wanted AI to understand their needs immediately."
+            src={interview3}
+            alt="Illustration representing trial-and-error with AI"
           />
         </div>
       </section>
 
       <section class="case-study-section">
         <SectionHeading title="Crucial features in existing AI tools are going unnoticed due to unclear design." />
-        <div class="insights-grid flex row">
-          <Insight body='0% of participants were able to locate Gemini’s “regenerate” button to generate a new response.' />
-          <Insight body="3 out of 4 participants avoided Gemini’s browse arrows due to unclear functionality." />
+        <div class="insights-grid">
+          <Insight
+            body='0% of participants were able to locate Gemini’s “regenerate” button to generate a new response.'
+            src={test1}
+            alt="Gemini regenerate control that participants could not find"
+          />
+          <Insight
+            body="3 out of 4 participants avoided Gemini’s browse arrows due to unclear functionality."
+            src={test2}
+            alt="Gemini browse arrows that participants avoided"
+          />
         </div>
       </section>
 
@@ -128,10 +163,20 @@ function Thread() {
             before developing Thread as a working app.
           </p>
         </SectionHeading>
-        <Placeholder className="placeholder-wireframes" />
-        <div class="process-split flex row">
-          <Placeholder className="placeholder-process" />
-          <Placeholder className="placeholder-process" />
+        <CaseStudyImage
+          src={sketch}
+          alt="Low-fidelity Thread sketches and early screen flows"
+          className="case-study-image-section"
+        />
+        <div class="process-split">
+          <CaseStudyImage
+            src={wireframe1}
+            alt="Thread medium-fidelity wireframes"
+          />
+          <CaseStudyImage
+            src={wireframe2}
+            alt="Thread high-fidelity prototype screens"
+          />
         </div>
       </section>
 
@@ -153,7 +198,11 @@ function Thread() {
             reducing potential user frustration due to long loading times.
           </p>
         </SectionHeading>
-        <Placeholder className="placeholder-code" />
+        <CaseStudyImage
+          src={constraint}
+          alt="Diagram of Thread clothing image data stored as JSON descriptions"
+          className="case-study-image-section"
+        />
       </section>
 
       <section class="case-study-section">
@@ -161,7 +210,11 @@ function Thread() {
           label="final solution"
           title="AI recommends outfits based on user input, not prompts."
         />
-        <Placeholder className="placeholder-final" />
+        <CaseStudyImage
+          src={finalImage}
+          alt="Final Thread splash screen"
+          className="case-study-image-section"
+        />
       </section>
 
       <section class="case-study-section">

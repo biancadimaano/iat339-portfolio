@@ -39,17 +39,61 @@
     align-items: baseline;
 }
 
+@media (max-width: 1100px) {
+    .site-footer,
+    .site-footer.flex.row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.5rem;
+    }
+
+    .site-footer-brand {
+        font-size: 2.5rem;
+        white-space: normal;
+    }
+
+    .site-footer-links,
+    .site-footer-links.flex.row {
+        flex-wrap: wrap;
+        row-gap: 1rem;
+    }
+}
+
 @media (max-width: 1024px) {
     .flex.row {
         flex-direction: column;
     }
 
-    div.case-study {
-        padding: 3rem;
+    .site-nav.flex.row,
+    .site-nav-links.flex.row,
+    .site-footer-links.flex.row,
+    .about-me-photos.flex.row {
+        flex-direction: row;
+    }
+
+    .site-nav,
+    .site-footer {
+        padding-left: 3rem;
+        padding-right: 3rem;
+    }
+
+    .selected-works,
+    .about-me {
+        padding-left: 3rem;
+        padding-right: 3rem;
+    }
+
+    .about-me-copy p:not(.about-me-label) {
+        font-size: 1.35rem;
+    }
+
+    .about-me-photo img,
+    .about-me-photo-frame {
+        height: 14rem;
     }
 
     header.hero {
-        padding: 3rem;
+        padding: 1.5rem 3rem 3rem;
     }
 
     .hero .hero-name h1 {
@@ -73,38 +117,67 @@
 }
 
 @media (max-width: 640px) {
-    div.case-study {
+    .site-nav,
+    .site-footer,
+    .site-nav.flex.row,
+    .site-footer.flex.row {
+        padding-left: 2rem;
+        padding-right: 2rem;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.5rem;
+    }
+
+    .site-nav-links,
+    .site-nav-links.flex.row {
+        gap: 1.25rem;
+        flex-direction: row;
+    }
+
+    .site-footer-brand {
+        font-size: 2rem;
+        white-space: normal;
+    }
+
+    .site-footer-links,
+    .site-footer-links.flex.row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+
+    .selected-works {
+        padding: 2rem 2rem 0;
+    }
+
+    .about-me {
         padding: 2rem;
     }
 
-    .case-study .placeholder-hero,
-    .case-study .placeholder-lg,
-    .case-study .placeholder-final,
-    .case-study .placeholder-code {
-        height: 16rem;
+    .about-me-copy p:not(.about-me-label) {
+        font-size: 1.15rem;
+        line-height: 120%;
     }
 
-    .case-study .placeholder-md,
-    .case-study .placeholder-process,
-    .case-study .placeholder-wireframes {
+    .about-me-photos,
+    .about-me-photos.flex.row {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .about-me-photo {
+        flex: none;
+        width: 100%;
+    }
+
+    .about-me-photo img,
+    .about-me-photo-frame {
         height: 12rem;
     }
 
-    .case-study .placeholder-sm {
-        height: 10rem;
-    }
-
-    .case-study .challenge-box {
-        padding: 1.5rem;
-    }
-
-    .case-study .case-study-section {
-        margin-top: 4rem;
-    }
-
     header.hero {
-        padding: 2rem;
-        height: calc(100vh - 4rem);
+        padding: 1rem 2rem 2rem;
+        height: calc(100vh - 8rem);
     }
 
     .hero .hero-name h1 {

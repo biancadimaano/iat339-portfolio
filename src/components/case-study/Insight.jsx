@@ -1,9 +1,14 @@
+import CaseStudyImage from "./CaseStudyImage";
 import Placeholder from "./Placeholder";
 
-function Insight({ body, placeholderClass = "placeholder-md" }) {
+function Insight({ body, src, alt = "" }) {
   return (
     <div class="insight flex column gap-1">
-      <Placeholder className={placeholderClass} />
+      {src ? (
+        <CaseStudyImage src={src} alt={alt} />
+      ) : (
+        <Placeholder className="placeholder-md" />
+      )}
       <p class="paragraph">{body}</p>
     </div>
   );
