@@ -1,11 +1,17 @@
+/* PAGE ------------------- */
 .style-guide {
     background-color: var(--neutral-200);
     min-height: 100vh;
 }
 
+/* SECTION HEADERS -------- */
 .style-guide .section-header {
     padding: 1rem 2rem;
     border-bottom: 1px var(--pink-400) solid;
+}
+
+.style-guide .section-header h2 {
+    color: var(--pink-400);
 }
 
 .style-guide .redaction {
@@ -16,10 +22,7 @@
     letter-spacing: -3%;
 }
 
-.style-guide .section-header h2 {
-    color: var(--pink-400);
-}
-
+/* HEADER ----------------- */
 .style-guide header {
     background-color: var(--pink-400);
     padding: 2rem 3rem 2rem 3rem;
@@ -48,6 +51,15 @@
     color: var(--pink-200) !important;
 }
 
+/* EXAMPLES --------------- */
+.style-guide .example {
+    padding: 3rem 4rem 0 4rem;
+}
+
+.style-guide .example.last {
+    margin-bottom: 3rem;
+}
+
 .style-guide .example h4:not(.typography-list h4) {
     font-size: 1rem !important;
     font-weight: 300 !important;
@@ -62,14 +74,7 @@
     color: var(--neutral-100);
 }
 
-.style-guide .example {
-    padding: 3rem 4rem 0 4rem;
-}
-
-.style-guide .example.last {
-    margin-bottom: 3rem;
-}
-
+/* CODE ------------------- */
 .style-guide code {
     background-color: var(--neutral-100);
     padding: 1.5rem 2rem;
@@ -100,6 +105,7 @@
     padding-left: 8rem;
 }
 
+/* COLOURS ---------------- */
 .style-guide .colour-swatch .redaction {
     font-size: 1.5rem;
 }
@@ -118,6 +124,7 @@
     font-size: 1.5rem;
 }
 
+/* IMAGES ----------------- */
 .style-guide img {
     width: 30%;
 }
@@ -126,6 +133,7 @@
     width: 100%;
 }
 
+/* CITATIONS -------------- */
 .style-guide .citations p {
     font-weight: 500;
 }
