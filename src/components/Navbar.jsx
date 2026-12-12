@@ -9,7 +9,6 @@ function Navbar() {
       <div class="site-nav-links flex row">
         <a href="/#works">selected works</a>
         <a href="/#about">about</a>
-        <a href="/#contact">contact</a>
       </div>
     </nav>
   );
