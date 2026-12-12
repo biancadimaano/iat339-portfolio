@@ -41,7 +41,7 @@ function Homepage() {
         <div class="projects-list flex row gap-1">
           <ProjectCard
             project_name="Thread"
-            description="Lorem ipsum dolor sit amet consectetur. Netus nisi leo eu integer felis. Montes cursus diam ut velit sollicitudin aliquet nulla dolor."
+            description="Rethinking AI interaction without prompts, through the lens of fashion styling. 1st Place at the CMPT363 Project Showcase."
             src={thread1280}
             srcSet={`${thread640} 640w, ${thread1280} 1280w, ${thread1920} 1920w, ${thread2560} 2560w`}
             sizes="100vw"
@@ -50,7 +50,7 @@ function Homepage() {
           />
           <ProjectCard
             project_name="Euodia"
-            description="Lorem ipsum dolor sit amet consectetur. Netus nisi leo eu integer felis. Montes cursus diam ut velit sollicitudin aliquet nulla dolor."
+            description="A speculative survival smartwatch with a futuristic UI and animated microinteractions. 1st Place at SparkJam 2025."
             src={euodia1280}
             srcSet={`${euodia640} 640w, ${euodia1280} 1280w, ${euodia1920} 1920w, ${euodia2560} 2560w`}
             sizes="100vw"
