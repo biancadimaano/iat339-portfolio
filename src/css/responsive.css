@@ -193,7 +193,7 @@
 
     .hero .hero-bio p {
         font-size: 2.5rem;
-        letter-spacing: -2%;
+        letter-spacing: -0.02em;
     }
 
     .hero .hero-bio p span {

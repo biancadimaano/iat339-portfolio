@@ -161,7 +161,7 @@ function StyleGuide() {
 
           {/* Code Example */}
           <h4>CSS Styles</h4>
-          <code>
+          <div class="code">
             <p>color: var(--pink-100);</p>
             <p>color: var(--pink-200);</p>
             <p>color: var(--pink-300);</p>
@@ -172,7 +172,7 @@ function StyleGuide() {
             <p>color: var(--neutral-300);</p>
             <p>color: var(--neutral-400);</p>
             <p>color: var(--neutral-500);</p>
-          </code>
+          </div>
           {/* --- Code Example */}
         </div>
         {/* --- Colours */}
@@ -199,14 +199,14 @@ function StyleGuide() {
 
           {/* Code Example */}
           <h4>CSS Styles</h4>
-          <code>
+          <div class="code">
             <p>font-family: 'Redaction'</p>
             <p>font-style: italic </p> <br />
             <p>font-family: 'Geist'</p>
             <p>font-weight: 500 </p> <br />
             <p>font-family: 'Geist'</p>
             <p>font-weight: 300 </p>
-          </code>
+          </div>
           {/* --- Code Example */}
         </div>
         {/* --- Typefaces */}
@@ -224,13 +224,13 @@ function StyleGuide() {
 
           {/* Code Example */}
           <h4>HTML Code</h4>
-          <code>
+          <div class="code">
             <p>&lt;h1&gt;heading 1&lt;/h1&gt;</p>
             <p>&lt;h2&gt;heading 2&lt;/h2&gt;</p>
             <p>&lt;h3&gt;heading 3&lt;/h3&gt;</p>
             <p>&lt;h4&gt;heading 4&lt;/h4&gt;</p>
             <p>&lt;h5&gt;heading 5&lt;/h5&gt;</p>
-          </code>
+          </div>
           {/* --- Code Example */}
         </div>
         {/* --- Typography */}
@@ -263,7 +263,7 @@ function StyleGuide() {
 
           {/* Code Example */}
           <h4>HTML Code</h4>
-          <code>
+          <div class="code">
             <p>&lt;div class="content-block flex column gap-1"&gt;</p>
             <p class="indent">
               &lt;p class="eyebrow"&gt;Eyebrow Label&lt;/p&gt;
@@ -292,7 +292,7 @@ function StyleGuide() {
             <p class="indent-2">&lt;/p&gt;</p>
             <p class="indent">&lt;/div&gt;</p>
             <p>&lt;/div&gt;</p>
-          </code>
+          </div>
           {/* --- Code Example */}
         </div>
         {/* --- Heading & Paragraph */}
@@ -317,11 +317,11 @@ function StyleGuide() {
 
           {/* Code Example */}
           <h4>HTML Code</h4>
-          <code>
+          <div class="code">
             <p>&lt;p&gt;This is an&lt;/p&gt;</p>
             <p class="indent">&lt;a href=""&gt;in-text link&lt;/a&gt;</p>
             <p>&lt;p&gt;example.&lt;/p&gt;</p>
-          </code>
+          </div>
           {/* --- Code Example */}
         </div>
         {/* --- In-text Link */}
@@ -338,14 +338,14 @@ function StyleGuide() {
 
           {/* Code Example */}
           <h4>HTML Code</h4>
-          <code>
+          <div class="code">
             <p>&lt;button class="primary"&gt;Primary Button &lt;/button&gt;</p>
             <p>
               &lt;button class="secondary"&gt;Secondary Button &lt;/button&gt;
             </p>
             <p>&lt;button class="outline"&gt;Outline Button &lt;/button&gt;</p>
             <p>&lt;button class="flat"&gt;Flat Button &lt;/button&gt;</p>
-          </code>
+          </div>
           {/* --- Code Example */}
         </div>
         {/* --- Buttons */}
@@ -362,7 +362,7 @@ function StyleGuide() {
 
           {/* Code Example */}
           <h4>HTML Code</h4>
-          <code>
+          <div class="code">
             <p>&lt;figure&gt;</p>
             <p class="indent">
               &lt;img src={"{placeholder}"} alt="This text describes the
@@ -372,7 +372,7 @@ function StyleGuide() {
             <p class="indent-2">This is a caption.</p>
             <p class="indent">&lt;/figcaption&gt;</p>
             <p>&lt;/figure&gt;</p>
-          </code>
+          </div>
           {/* --- Code Example */}
         </div>
         {/* --- Image */}
@@ -429,7 +429,7 @@ function StyleGuide() {
 
           {/* Code Example */}
           <h4>HTML Code</h4>
-          <code>
+          <div class="code">
             <p>&lt;a href=""&gt;</p>
             <p class="indent">&lt;div class="project-card flex column gap-1"&gt;</p>
             <p class="indent-2">&lt;figure class="flex column gap-05"&gt;</p>
@@ -451,7 +451,7 @@ function StyleGuide() {
             <p class="indent-2">&lt;/div&gt;</p>
             <p class="indent">&lt;/div&gt;</p>
             <p>&lt;/a&gt;</p>
-          </code>
+          </div>
           {/* --- Code Example */}
         </div>
         {/* --- Project Card */}

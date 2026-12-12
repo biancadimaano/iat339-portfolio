@@ -17,7 +17,7 @@ function ProjectCard({project_name, description, src, srcSet, sizes, alt, to}) {
         </figure>
 
         <div class="project-details">
-          <h3>{project_name}</h3>
+          <h2>{project_name}</h2>
           <p>
             {description}
           </p>

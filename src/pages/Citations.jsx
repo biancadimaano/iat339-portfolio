@@ -5,7 +5,7 @@ function Citations() {
     <div class="style-guide">
       <section id="citations-section">
         <div class="section-header flex row justify-between">
-          <h2 class="redaction">citations</h2>
+          <h1 class="redaction">citations</h1>
           <p class="yarndings">Y</p>
         </div>
 
