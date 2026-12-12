@@ -1,15 +1,14 @@
-html {
+.style-guide {
     background-color: var(--neutral-200);
+    min-height: 100vh;
 }
 
-.section-header {
-    display: flex;
-    justify-content: space-between;
+.style-guide .section-header {
     padding: 1rem 2rem;
     border-bottom: 1px var(--pink-400) solid;
 }
 
-.redaction {
+.style-guide .redaction {
     font-family: 'Redaction 20';
     font-style: italic;
     font-weight: 300;
@@ -17,161 +16,120 @@ html {
     letter-spacing: -3%;
 }
 
-.section-header h2 {
+.style-guide .section-header h2 {
     color: var(--pink-400);
 }
 
-header {
+.style-guide header {
     background-color: var(--pink-400);
     padding: 2rem 3rem 2rem 3rem;
 }
 
-.header-title {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+.style-guide .header-title {
     padding-left: 1rem;
     padding-bottom: 8rem;
 }
 
-header .yarndings {
+.style-guide header .yarndings {
     font-size: 6rem;
 }
 
-.header-details {
-    display: flex;
-    justify-content: space-between;
-}
-
-ul {
-    display: flex;
-    gap: 2rem;
+.style-guide ul {
     list-style: none;
     margin-top: rem;
 }
 
-li a {
+.style-guide li a {
     color: var(--neutral-100);
     font-weight: 200;
 }
 
-li a:hover, li a:focus {
+.style-guide li a:hover, .style-guide li a:focus {
     color: var(--pink-200) !important;
 }
 
-.project-details h3 {
-    font-size: 1rem !important;
-    font-weight: 500 !important;
-    margin-bottom: 0.25rem;
-}
-
-.example h4:not(.typography-list h4) {
+.style-guide .example h4:not(.typography-list h4) {
     font-size: 1rem !important;
     font-weight: 300 !important;
 }
 
-.yarndings {
+.style-guide .yarndings {
     color: var(--pink-400);
     font-size: 3rem;
 }
 
-.yarndings.text-white {
+.style-guide .yarndings.text-white {
     color: var(--neutral-100);
 }
 
-.example {
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
+.style-guide .example {
     padding: 3rem 4rem 0 4rem;
 }
 
-.example.last {
+.style-guide .example.last {
     margin-bottom: 3rem;
 }
 
-code {
+.style-guide code {
     background-color: var(--neutral-100);
     padding: 1.5rem 2rem;
     max-height: 250px;
     overflow-y: auto;
 }
 
-code p {
+.style-guide code p {
     color: var(--pink-300);
     font-family: 'Geist Mono';
     font-size: 0.875rem;
     font-weight: 300;
 }
 
-.indent {
+.style-guide .indent {
     padding-left: 2rem;
 }
 
-.indent-2 {
+.style-guide .indent-2 {
     padding-left: 4rem;
 }
 
-.indent-3 {
+.style-guide .indent-3 {
     padding-left: 6rem;
 }
 
-.indent-4 {
+.style-guide .indent-4 {
     padding-left: 8rem;
 }
 
-/* Colours */
-.colour-swatch .redaction {
+.style-guide .colour-swatch .redaction {
     font-size: 1.5rem;
 }
 
-.colour-swatch {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    gap: 2rem;
+.style-guide .colour-swatch {
     padding: 1.5rem;
 }
 
-.colour-swatch-row {
+.style-guide .colour-swatch-row {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
     gap: 0;
 }
 
-.colour_name {
+.style-guide .colour_name {
     font-size: 1.5rem;
 }
 
-
-/* Typefaces & Typography */
-.typeface-list, .typography-list {
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
-}
-
-.typography-list {
-    gap: 1rem;
-}
-
-/* Images */
-img {
+.style-guide img {
     width: 30%;
 }
 
-/* Templates */
-.templates {
-    display: flex;
-    flex-direction: column;
-
+.style-guide .project-card img {
+    width: 100%;
 }
 
-/* Citations */
-.citations p {
+.style-guide .citations p {
     font-weight: 500;
 }
 
-.citations a {
+.style-guide .citations a {
     font-weight: 300;
 }

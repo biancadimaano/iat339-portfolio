@@ -9,7 +9,7 @@ import '../../css/style-guide.css'
 
 function ColourSwatch ({colour_name, hexcode, text_colour}) {
     return (
-        <div class={`colour-swatch bg-${colour_name}`}>
+        <div class={`colour-swatch flex column justify-between gap-2 bg-${colour_name}`}>
             <p class={`hexcode text-${text_colour}`}>{hexcode}</p>
             <p class={`redaction text-${text_colour}`}>{colour_name}</p>
         </div>

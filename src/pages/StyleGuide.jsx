@@ -12,17 +12,17 @@ import "../css/style-guide.css";
 
 function StyleGuide() {
   return (
-    <div>
+    <div class="style-guide">
       <header>
         <div>
-          <div class="header-title">
+          <div class="header-title flex row justify-between align-center">
             <h1 class="text-white">portfolio style guide</h1>
             <p class="yarndings text-white">u</p>
           </div>
 
-          <div class="header-details">
+          <div class="header-details flex row justify-between">
             <nav>
-              <ul>
+              <ul class="flex row gap-2">
                 <li>
                   <a href="#colour-text-section">Colour & Text Styles</a>
                 </li>
@@ -57,13 +57,13 @@ function StyleGuide() {
 
       {/* Ethos */}
       <section id="ethos-section">
-        <div class="section-header">
+        <div class="section-header flex row justify-between">
           <h2 class="redaction">ethos</h2>
           <p class="yarndings">Y</p>
         </div>
 
         {/* Colours */}
-        <div class="example last">
+        <div class="example last flex column gap-1">
           <div>
             <p class="paragraph">
               I'm a product designer with a developer's mindset and a creative
@@ -87,13 +87,13 @@ function StyleGuide() {
 
       {/* Colour & Text Styles */}
       <section id="colour-text-section">
-        <div class="section-header">
+        <div class="section-header flex row justify-between">
           <h2 class="redaction">colour & text styles</h2>
           <p class="yarndings">Y</p>
         </div>
 
         {/* Colours */}
-        <div class="example">
+        <div class="example flex column gap-1">
           <h3>Colours</h3>
           <div>
             {/* Pink Swatches */}
@@ -172,20 +172,20 @@ function StyleGuide() {
         {/* --- Colours */}
 
         {/* Typefaces */}
-        <div class="example">
+        <div class="example flex column gap-1">
           <h3>Typefaces</h3>
-          <div class="typeface-list">
-            <div class="typeface redaction">
+          <div class="typeface-list flex column gap-05">
+            <div class="typeface redaction flex row justify-between align-end">
               <p class="display-text redaction">Redaction 20 Italic</p>
               <p>display</p>
             </div>
 
-            <div class="typeface geist">
+            <div class="typeface geist flex row justify-between align-end">
               <p class="heading-text">Geist Medium</p>
               <p>heading, emphasis</p>
             </div>
 
-            <div class="typeface geist">
+            <div class="typeface geist flex row justify-between align-end">
               <p class="body-text">Geist Light</p>
               <p>body, captions</p>
             </div>
@@ -204,9 +204,9 @@ function StyleGuide() {
         {/* --- Typefaces */}
 
         {/* Typography */}
-        <div class="example">
+        <div class="example flex column gap-1">
           <h3>Typography</h3>
-          <div class="typography-list">
+          <div class="typography-list flex column gap-1">
             <h1 class="text-accent">heading 1</h1>
             <h2 class="text-accent">heading 2</h2>
             <h3 class="text-accent">heading 3</h3>
@@ -226,12 +226,12 @@ function StyleGuide() {
         {/* --- Typography */}
 
         {/* Heading & Paragraph */}
-        <div class="example last">
+        <div class="example last flex column gap-1">
           <h3>Eyebrow, Heading & Paragraph</h3>
-          <div class="content-block">
+          <div class="content-block flex column gap-1">
             <p class="eyebrow">Eyebrow Label</p>
             <h3 class="heading">This is a heading.</h3>
-            <div class="paragraphs container">
+            <div class="paragraphs container flex column gap-1">
               <p class="paragraph">
                 Lorem ipsum dolor sit amet consectetur. Netus nisi leo eu
                 integer felis. Montes cursus diam ut velit sollicitudin aliquet
@@ -253,14 +253,14 @@ function StyleGuide() {
 
           <h4>HTML Code</h4>
           <code>
-            <p>&lt;div class="content-block"&gt;</p>
+            <p>&lt;div class="content-block flex column gap-1"&gt;</p>
             <p class="indent">
               &lt;p class="eyebrow"&gt;Eyebrow Label&lt;/p&gt;
             </p>
             <p class="indent">
               &lt;h3 class="heading"&gt;This is a heading.&lt;/h3&gt;
             </p>
-            <p class="indent">&lt;div class="paragraphs container&gt;</p>
+            <p class="indent">&lt;div class="paragraphs container flex column gap-1"&gt;</p>
             <p class="indent-2">&lt;p class="paragraph"&gt;</p>
             <p class="indent-3">
               Lorem ipsum dolor sit amet consectetur. Netus nisi leo eu integer
@@ -289,13 +289,13 @@ function StyleGuide() {
 
       {/* Text, Image, Form Elements */}
       <section id="text-image-form-section">
-        <div class="section-header">
+        <div class="section-header flex row justify-between">
           <h2 class="redaction">text, image & form elements</h2>
           <p class="yarndings">Y</p>
         </div>
 
         {/* In-text Link */}
-        <div class="example">
+        <div class="example flex column gap-1">
           <h3>In-text Link</h3>
           <div>
             <p>
@@ -313,9 +313,9 @@ function StyleGuide() {
         {/* --- In-text Link */}
 
         {/* Buttons */}
-        <div class="example">
+        <div class="example flex column gap-1">
           <h3>Buttons</h3>
-          <div class="button-container">
+          <div class="button-container flex row gap-2">
             <button class="primary">Primary Button</button>
             <button class="secondary">Secondary Button</button>
             <button class="outline">Outline Button</button>
@@ -335,10 +335,10 @@ function StyleGuide() {
         {/* --- Buttons */}
 
         {/* Image */}
-        <div class="example">
+        <div class="example flex column gap-1">
           <h3>Image</h3>
           <div>
-            <figure>
+            <figure class="flex column gap-05">
               <img src={placeholder} alt="This text describes the image." />
               <figcaption>This is a caption.</figcaption>
             </figure>
@@ -365,18 +365,18 @@ function StyleGuide() {
 
       {/* Card Elements */}
       <section id="card-section">
-        <div class="section-header">
+        <div class="section-header flex row justify-between">
           <h2 class="redaction">card elements</h2>
           <p class="yarndings">Y</p>
         </div>
 
         {/* Project Card */}
-        <div class="example last">
+        <div class="example last flex column gap-1">
           <h3>Project Card</h3>
-          <div class="projects-list">
+          <div class="projects-list flex row gap-1">
             <a href="">
-              <div class="project-card">
-                <figure>
+              <div class="project-card flex column gap-1">
+                <figure class="flex column gap-05">
                   <img src={placeholder} alt="This text describes the image." />
                 </figure>
 
@@ -392,8 +392,8 @@ function StyleGuide() {
             </a>
 
             <a href="">
-              <div class="project-card">
-                <figure>
+              <div class="project-card flex column gap-1">
+                <figure class="flex column gap-05">
                   <img src={placeholder} alt="This text describes the image." />
                 </figure>
 
@@ -412,8 +412,8 @@ function StyleGuide() {
           <h4>HTML Code</h4>
           <code>
             <p>&lt;a href=""&gt;</p>
-            <p class="indent">&lt;div class="project-card"&gt;</p>
-            <p class="indent-2">&lt;figure&gt;</p>
+            <p class="indent">&lt;div class="project-card flex column gap-1"&gt;</p>
+            <p class="indent-2">&lt;figure class="flex column gap-05"&gt;</p>
             <p class="indent-3">
               &lt;img src={"{placeholder}"} alt="This text describes the
               image."/&gt;
@@ -441,12 +441,12 @@ function StyleGuide() {
 
       {/* Templates */}
       <section id="templates-section">
-        <div class="section-header">
+        <div class="section-header flex row justify-between">
           <h2 class="redaction">templates</h2>
           <p class="yarndings">Y</p>
         </div>
 
-        <div class="example templates last">
+        <div class="example templates last flex column gap-1">
           <Link to="/template/homepage">
             <button class="outline">Template 1</button>
           </Link>
@@ -456,12 +456,12 @@ function StyleGuide() {
 
       {/* Citations */}
       <section id="citations-section">
-        <div class="section-header">
+        <div class="section-header flex row justify-between">
           <h2 class="redaction">citations</h2>
           <p class="yarndings">Y</p>
         </div>
 
-        <div class="example citations last">
+        <div class="example citations last flex column gap-1">
           <div>
             <p>Redaction 20</p>
             <a href="https://fonts.google.com/specimen/Redaction+20?preview.script=Latn">

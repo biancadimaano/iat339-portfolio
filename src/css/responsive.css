@@ -1,10 +1,40 @@
 .flex.row {
     display: flex;
-    gap: 1rem;
 }
 
 .flex.column {
     display: flex;
     flex-direction: column;
+}
+
+.gap-05 {
+    gap: 0.5rem;
+}
+
+.gap-1 {
     gap: 1rem;
+}
+
+.gap-2 {
+    gap: 2rem;
+}
+
+.gap-3 {
+    gap: 3rem;
+}
+
+.justify-between {
+    justify-content: space-between;
+}
+
+.align-center {
+    align-items: center;
+}
+
+.align-end {
+    align-items: end;
+}
+
+.align-baseline {
+    align-items: baseline;
 }

@@ -1,7 +1,6 @@
 /* Hero Section */
 .hero {
     height: 75vh;
-    justify-content: space-between;
     padding: 4rem;
 }
 
@@ -14,9 +13,8 @@
     max-width: 800px;
 }
 
-.hero-details {
-    justify-content: space-between;
-    align-items: center;
+.hero .yarndings {
+    font-size: 3rem;
 }
 
 /* Projects */

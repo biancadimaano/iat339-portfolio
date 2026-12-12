@@ -6,8 +6,8 @@ import "../css/main.css";
 function ProjectCard({project_name, description}) {
   return (
     <a href="">
-      <div class="project-card">
-        <figure>
+      <div class="project-card flex column gap-1">
+        <figure class="flex column gap-05">
           <img src={placeholder} alt="This text describes the image." />
         </figure>
 
