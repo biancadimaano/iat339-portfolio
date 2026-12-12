@@ -3,6 +3,7 @@
 Personal portfolio website built with React and Vite.
 
 ## Getting started
+[Node.js](https://nodejs.org/) is required to run this program.
 
 ```bash
 npm install
