@@ -44,6 +44,10 @@
         flex-direction: column;
     }
 
+    div.case-study {
+        padding: 3rem;
+    }
+
     header.hero {
         padding: 3rem;
     }
@@ -69,6 +73,35 @@
 }
 
 @media (max-width: 640px) {
+    div.case-study {
+        padding: 2rem;
+    }
+
+    .case-study .placeholder-hero,
+    .case-study .placeholder-lg,
+    .case-study .placeholder-final,
+    .case-study .placeholder-code {
+        height: 16rem;
+    }
+
+    .case-study .placeholder-md,
+    .case-study .placeholder-process,
+    .case-study .placeholder-wireframes {
+        height: 12rem;
+    }
+
+    .case-study .placeholder-sm {
+        height: 10rem;
+    }
+
+    .case-study .challenge-box {
+        padding: 1.5rem;
+    }
+
+    .case-study .case-study-section {
+        margin-top: 4rem;
+    }
+
     header.hero {
         padding: 2rem;
         height: calc(100vh - 4rem);

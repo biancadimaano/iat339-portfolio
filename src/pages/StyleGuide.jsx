@@ -2,9 +2,12 @@
   Style Guide
 */
 
+// Component Imports 
 import { Link } from "react-router-dom";
 import ColourSwatch from "../components/style-guide/ColourSwatch";
 import placeholder from "../images/image_placeholder.png";
+
+// CSS Imports 
 import "../css/normalize.css";
 import "../css/variables.css";
 import "../css/main.css";
@@ -13,6 +16,7 @@ import "../css/style-guide.css";
 function StyleGuide() {
   return (
     <div class="style-guide">
+      {/* Header */}
       <header>
         <div>
           <div class="header-title flex row justify-between align-center">
@@ -35,9 +39,6 @@ function StyleGuide() {
                   <a href="#card-section">Card Elements</a>
                 </li>
                 <li>
-                  <a href="#templates-section">Templates</a>
-                </li>
-                <li>
                   <a href="#citations-section">Citations</a>
                 </li>
                 <li>
@@ -54,6 +55,7 @@ function StyleGuide() {
           </div>
         </div>
       </header>
+      {/* --- Header */}
 
       {/* Ethos */}
       <section id="ethos-section">
@@ -83,7 +85,7 @@ function StyleGuide() {
           </div>
         </div>
       </section>
-      {/* Ethos */}
+      {/* --- Ethos */}
 
       {/* Colour & Text Styles */}
       <section id="colour-text-section">
@@ -124,6 +126,7 @@ function StyleGuide() {
                 text_colour="white"
               />
             </div>
+            {/* --- Pink Swatches */}
 
             {/* Neutral Swatches */}
             <div class="colour-swatch-row">
@@ -153,8 +156,10 @@ function StyleGuide() {
                 text_colour="white"
               />
             </div>
+            {/* --- Neutral Swatches */}
           </div>
 
+          {/* Code Example */}
           <h4>CSS Styles</h4>
           <code>
             <p>color: var(--pink-100);</p>
@@ -168,6 +173,7 @@ function StyleGuide() {
             <p>color: var(--neutral-400);</p>
             <p>color: var(--neutral-500);</p>
           </code>
+          {/* --- Code Example */}
         </div>
         {/* --- Colours */}
 
@@ -191,6 +197,7 @@ function StyleGuide() {
             </div>
           </div>
 
+          {/* Code Example */}
           <h4>CSS Styles</h4>
           <code>
             <p>font-family: 'Redaction'</p>
@@ -200,6 +207,7 @@ function StyleGuide() {
             <p>font-family: 'Geist'</p>
             <p>font-weight: 300 </p>
           </code>
+          {/* --- Code Example */}
         </div>
         {/* --- Typefaces */}
 
@@ -214,6 +222,7 @@ function StyleGuide() {
             <h5 class="text-accent">heading 5</h5>
           </div>
 
+          {/* Code Example */}
           <h4>HTML Code</h4>
           <code>
             <p>&lt;h1&gt;heading 1&lt;/h1&gt;</p>
@@ -222,6 +231,7 @@ function StyleGuide() {
             <p>&lt;h4&gt;heading 4&lt;/h4&gt;</p>
             <p>&lt;h5&gt;heading 5&lt;/h5&gt;</p>
           </code>
+          {/* --- Code Example */}
         </div>
         {/* --- Typography */}
 
@@ -251,6 +261,7 @@ function StyleGuide() {
             </div>
           </div>
 
+          {/* Code Example */}
           <h4>HTML Code</h4>
           <code>
             <p>&lt;div class="content-block flex column gap-1"&gt;</p>
@@ -282,6 +293,7 @@ function StyleGuide() {
             <p class="indent">&lt;/div&gt;</p>
             <p>&lt;/div&gt;</p>
           </code>
+          {/* --- Code Example */}
         </div>
         {/* --- Heading & Paragraph */}
       </section>
@@ -303,12 +315,14 @@ function StyleGuide() {
             </p>
           </div>
 
+          {/* Code Example */}
           <h4>HTML Code</h4>
           <code>
             <p>&lt;p&gt;This is an&lt;/p&gt;</p>
             <p class="indent">&lt;a href=""&gt;in-text link&lt;/a&gt;</p>
             <p>&lt;p&gt;example.&lt;/p&gt;</p>
           </code>
+          {/* --- Code Example */}
         </div>
         {/* --- In-text Link */}
 
@@ -322,6 +336,7 @@ function StyleGuide() {
             <button class="flat">Flat Button</button>
           </div>
 
+          {/* Code Example */}
           <h4>HTML Code</h4>
           <code>
             <p>&lt;button class="primary"&gt;Primary Button &lt;/button&gt;</p>
@@ -331,6 +346,7 @@ function StyleGuide() {
             <p>&lt;button class="outline"&gt;Outline Button &lt;/button&gt;</p>
             <p>&lt;button class="flat"&gt;Flat Button &lt;/button&gt;</p>
           </code>
+          {/* --- Code Example */}
         </div>
         {/* --- Buttons */}
 
@@ -344,6 +360,7 @@ function StyleGuide() {
             </figure>
           </div>
 
+          {/* Code Example */}
           <h4>HTML Code</h4>
           <code>
             <p>&lt;figure&gt;</p>
@@ -356,6 +373,7 @@ function StyleGuide() {
             <p class="indent">&lt;/figcaption&gt;</p>
             <p>&lt;/figure&gt;</p>
           </code>
+          {/* --- Code Example */}
         </div>
         {/* --- Image */}
 
@@ -409,6 +427,7 @@ function StyleGuide() {
             </a>
           </div>
 
+          {/* Code Example */}
           <h4>HTML Code</h4>
           <code>
             <p>&lt;a href=""&gt;</p>
@@ -433,26 +452,11 @@ function StyleGuide() {
             <p class="indent">&lt;/div&gt;</p>
             <p>&lt;/a&gt;</p>
           </code>
+          {/* --- Code Example */}
         </div>
         {/* --- Project Card */}
 
-        {/* Put Contact Cards */}
       </section>
-
-      {/* Templates */}
-      <section id="templates-section">
-        <div class="section-header flex row justify-between">
-          <h2 class="redaction">templates</h2>
-          <p class="yarndings">Y</p>
-        </div>
-
-        <div class="example templates last flex column gap-1">
-          <Link to="/template/homepage">
-            <button class="outline">Template 1</button>
-          </Link>
-        </div>
-      </section>
-      {/* --- Templates */}
 
       {/* Citations */}
       <section id="citations-section">

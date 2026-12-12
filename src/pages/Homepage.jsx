@@ -1,4 +1,7 @@
+// Component Imports 
 import ProjectCard from "../components/ProjectCard";
+
+// Image Imports 
 import hero560 from "../images/homepage/hero-560.png";
 import hero1395 from "../images/homepage/hero-1395.png";
 import hero1860 from "../images/homepage/hero-1860.png";
@@ -12,6 +15,7 @@ import euodia1280 from "../images/homepage/euodia-1280.png";
 import euodia1920 from "../images/homepage/euodia-1920.png";
 import euodia2560 from "../images/homepage/euodia-2560.png";
 
+// CSS Imports 
 import "../css/homepage.css";
 
 function Homepage() {

@@ -18,7 +18,7 @@ body {
     max-width: 100%;
 }
 
-/* Text Elements */
+/* TEXT ELEMENTS ------------- */
 
 h1 {
     font-family: 'Redaction 20', 'Times New Roman', serif;
@@ -34,11 +34,7 @@ h2 {
     font-size: 3rem;
 }
 
-h3 {
-    font-size: 2rem;
-}
-
-h4 {
+h3, h4 {
     font-size: 1.5rem;
 }
 
@@ -71,12 +67,12 @@ a:hover, a:focus {
     color: var(--pink-300);
 }
 
-/* Ethos */
+/* ETHOS SECTION ------------- */
 #ethos-section .paragraph {
     margin-bottom: 1rem;
 }
 
-/* Typefaces & Typography */
+/* TYPOGRAPHY SECTION ------- */
 .typeface p {
     color: var(--neutral-400);
     font-style: normal;
@@ -99,18 +95,17 @@ p.display-text {
     font-weight: 300;
 }
 
-/* Eyebrow, Heading, Paragraph */
 .eyebrow {
     color: var(--neutral-400);
     font-size: 0.875rem;
     font-weight: 500;
 }
 
-.paragraph {
+/* .paragraph {
     max-width: 45rem;
-}
+} */
 
-/* Buttons */
+/* BUTTONS ------------------- */
 button {
     border: none;
     padding: 1rem 2rem;
@@ -146,12 +141,12 @@ button:hover {
     color: var(--neutral-100);
 }
 
-/* Images */
+/* IMAGES -------------------- */
 figcaption {
     color: var(--neutral-400);
 }
 
-/* Projects */
+/* PROJECTS LIST -------------- */
 .projects-list {
     background-color: var(--neutral-100);
     padding: 1rem;
@@ -182,6 +177,7 @@ figcaption {
     font-size: 1.25rem;
 }
 
+/* CONTACT SECTION ------------ */
 .contact {
     padding: 6rem;
     padding-top: 2rem;
@@ -203,7 +199,7 @@ figcaption {
     font-weight: 300;
 }
 
-/* Footer */
+/* FOOTER -------------------- */
 footer {
     margin: 6rem;
     margin-top: 0;

@@ -3,7 +3,7 @@ body {
     overflow-x: hidden;
 }
 
-/* Hero Section */
+/* HERO SECTION ------------- */
 .hero {
     height: calc(100vh - 8rem);
     padding: 4rem;
@@ -55,7 +55,7 @@ body {
     z-index: -1000;
 }
 
-/* Projects */
+/* PROJECTS LIST ------------ */
 .projects-list {
     background-color: transparent;
     padding: 3rem;
