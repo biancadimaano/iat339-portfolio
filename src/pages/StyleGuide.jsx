@@ -39,7 +39,7 @@ function StyleGuide() {
                   <a href="#card-section">Card Elements</a>
                 </li>
                 <li>
-                  <a href="#citations-section">Citations</a>
+                  <Link to="/citations">Citations</Link>
                 </li>
                 <li>
                   <a
@@ -457,57 +457,6 @@ function StyleGuide() {
         {/* --- Project Card */}
 
       </section>
-
-      {/* Citations */}
-      <section id="citations-section">
-        <div class="section-header flex row justify-between">
-          <h2 class="redaction">citations</h2>
-          <p class="yarndings">Y</p>
-        </div>
-
-        <div class="example citations last flex column gap-1">
-          <div>
-            <p>Redaction 20</p>
-            <a href="https://fonts.google.com/specimen/Redaction+20?preview.script=Latn">
-              https://fonts.google.com/specimen/Redaction+20?preview.script=Latn
-            </a>
-          </div>
-
-          <div>
-            <p>Geist</p>
-            <a href="https://fonts.google.com/specimen/Geist?query=geist">
-              https://fonts.google.com/specimen/Geist?query=geist
-            </a>
-          </div>
-
-          <div>
-            <p>Geist Mono</p>
-            <a href="https://fonts.google.com/specimen/Geist+Mono?query=geist+mono">
-              https://fonts.google.com/specimen/Geist+Mono?query=geist+mono
-            </a>
-          </div>
-
-          <div>
-            <p>Yarndings 20</p>
-            <a href="https://fonts.google.com/specimen/Yarndings+20?query=yarndings+20&preview.script=Latn">
-              https://fonts.google.com/specimen/Yarndings+20?query=yarndings+20&preview.script=Latn
-            </a>
-          </div>
-
-          <div>
-            <p>MDN Web Docs</p>
-            <a href="https://developer.mozilla.org/en-US/">
-              https://developer.mozilla.org/en-US/
-            </a>
-          </div>
-
-          <div>
-            <p>W3Schools</p>
-            <a href="https://www.w3schools.com/">https://www.w3schools.com/</a>
-          </div>
-        </div>
-      </section>
-      {/* --- Citations */}
     </div>
   );
 }
